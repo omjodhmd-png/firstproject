@@ -1,17 +1,24 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import React from "react";
+import ReactDom from "react-dom/client";
+import "./index.css"
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+function Eghousni() {
+    return(
+        <section className="contenir" >
+           <Product1/>
+          
+        </section>
+    )
+};
+function Product1(){
+    return(
+      <article className="articl" >
+        <img src="Argan-min.jpg" />
+         <p>زيت اركان  </p>
+         <p>100dh</p>
+      </article>)
+}
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+
+const root=ReactDom.createRoot(document.getElementById("root"));
+root.render(<Eghousni/>);
